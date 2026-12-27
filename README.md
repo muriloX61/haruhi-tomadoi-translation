@@ -2,7 +2,7 @@
 
 *Suzumiya Haruhi no Tomadoi* (涼宮ハルヒの戸惑) · PlayStation 2 · Unofficial fan translation
 
-[Browse releases](https://github.com/muriloX61/haruhi-tomadoi-translation/releases) · [Report a problem](https://github.com/muriloX61/haruhi-tomadoi-translation/issues/new)
+[Project website](https://murilox61.github.io/haruhi-tomadoi-translation/) · [Browse releases](https://github.com/muriloX61/haruhi-tomadoi-translation/releases) · [Report a problem](https://github.com/muriloX61/haruhi-tomadoi-translation/issues/new)
 
 Play the Japanese PS2 game in English with the original Japanese voices, artwork and gameplay. The portable patcher creates a new ISO from your own Japanese disc image. The game is not included.
 
